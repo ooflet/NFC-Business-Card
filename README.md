@@ -12,4 +12,8 @@ Made for Hack Club Advent - Day 3
 | R1 | 47Ω Resistor | 0603WAF470JT5E | 20 | $0.0468 |
 | U1 | NFC IC | NT3H2111W0FHKH | 5 | $4.2844 |
 
-
+# Screenshots
+<img width="618" height="461" alt="image" src="https://github.com/user-attachments/assets/8df383fb-3c40-4133-9b9d-191796f5e056" />
+<img width="1038" height="691" alt="image" src="https://github.com/user-attachments/assets/0c28137a-b7c9-4e00-852b-8a6a22489e05" />
+<img width="1206" height="822" alt="image" src="https://github.com/user-attachments/assets/ba427340-f5e4-4084-b6e0-1819cf8807b7" />
+<img width="1206" height="822" alt="image" src="https://github.com/user-attachments/assets/0f09efcf-22c3-4217-92ac-bdcfe3dd1822" />
